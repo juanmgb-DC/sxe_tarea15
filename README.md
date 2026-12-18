@@ -50,3 +50,25 @@
 
 **Modulo reinstalado**
 ![alt text](image-12.png)
+
+
+
+
+## Incidencias / Uso de IA
+
+**Incidencia/Causa**
+
+Modulo parguela_reparaciones no aparecía / Modo desarrollador no estaba activado
+
+Error en el views / Etiqueta group mal creada
+
+Carpetas __pycache__ en GitHub / .gitignore no eliminó archivos que ya estaban commiteados
+
+
+**Para que usé la IA**
+
+- Ayuda en con la creacion y el codigo de extra-addons
+
+- Corregir el error del <group>
+
+- Correguir el __pycache__ de GitHub
