@@ -4,52 +4,52 @@
 ## Hito 1
 
 **Bind mount en el docker compose**
-![alt text](image.png)
+![alt text](capturas/image.png)
 
 **Archivo odo conf dentro del contenedor**
-![alt text](image-1.png)
+![alt text](capturas/image-1.png)
 
 **Permisos de la carpeta del modulo**
-![alt text](image-2.png)
+![alt text](capturas/image-2.png)
 
 **Modulo instalado en Odoo**
-![alt text](image-3.png)
+![alt text](capturas/image-3.png)
 
 
 ## Hito 2
 
 **Tabla parguela_reparacion en pgAdmin**
-![alt text](image-4.png)
+![alt text](capturas/image-4.png)
 
 **Modelo parguela.reparacion en Odoo**
-![alt text](image-5.png)
+![alt text](capturas/image-5.png)
 
 
 ## Hito 3
 
 **Menu taller en Odoo y vista de reparaciones**
-![alt text](image-6.png)
+![alt text](capturas/image-6.png)
 
 **Vista de REP-001**
-![alt text](image-7.png)
+![alt text](capturas/image-7.png)
 
 **Validacion de campo**
-![alt text](image-8.png)
+![alt text](capturas/image-8.png)
 
 
 ## Hito 4
 
 **Filtro 'Pendientes'**
-![alt text](image-10.png)
+![alt text](capturas/image-10.png)
 
 **Agrupacion por Estado**
-![alt text](image-9.png)
+![alt text](capturas/image-9.png)
 
 **Tabla eliminada tras desinstalar**
-![alt text](image-11.png)
+![alt text](capturas/image-11.png)
 
 **Modulo reinstalado**
-![alt text](image-12.png)
+![alt text](capturas/image-12.png)
 
 
 
@@ -64,6 +64,7 @@ Error en el views / Etiqueta group mal creada
 
 Carpetas __pycache__ en GitHub / .gitignore no eliminó archivos que ya estaban commiteados
 
+Imagenes no visibles en GitHub / Tenía la ruta mal puesta
 
 **Para que usé la IA**
 
@@ -72,3 +73,5 @@ Carpetas __pycache__ en GitHub / .gitignore no eliminó archivos que ya estaban 
 - Corregir el error del <group>
 
 - Correguir el __pycache__ de GitHub
+
+- Ayuda formato imagenes 
