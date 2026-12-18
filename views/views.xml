@@ -52,4 +52,24 @@
     <menuitem id="reparacion_menu_reparaciones" name="Reparaciones"
               parent="reparacion_menu_gestion"
               action="reparacion_action"/>
+              <record id="reparacion_view_search" model="ir.ui.view">
+        <field name="name">parguela.reparacion.search</field>
+        <field name="model">parguela.reparacion</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="cliente"/>
+                <field name="equipo"/>
+                <filter name="pendientes" string="Pendientes"
+                        domain="[('estado', '!=', 'entregada')]"/>
+                <filter name="en_garantia" string="En garantía"
+                        domain="[('en_garantia', '=', True)]"/>
+                <separator/>
+                <group>
+                    <filter name="group_estado" string="Estado"
+                            context="{'group_by': 'estado'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
 </odoo>
